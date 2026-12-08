@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+kubernetes/models/
+kubernetes/data/*.npz
+.ipynb_checkpoints/
