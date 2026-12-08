@@ -1,0 +1,18 @@
+05:51:23 all four tenant services are up
+05:52:10 A drift: 75000 flows replayed in 36s
+05:52:10 A: offline reference run of the same code ...
+05:52:46           shifted_share      n  attack_share        F1    Recall       FPR  alarms_after_warmup  first_alarm_flows_after_warmup  refits  refit_s_total  alarms_offline
+tenant                                                                                                                                                                
+tenant-a            0.0  14479      0.198425  0.960281  0.950922  0.007324                    2                           12995       2       1.347311               2
+tenant-b            0.0  14357      0.196211  0.971530  0.969116  0.006326                    1                           40313       1       0.578167               1
+tenant-c            0.0  14388      0.195232  0.955592  0.938412  0.006218                    3                           16520       3       1.644150               3
+tenant-d            1.0  16776      0.291786  0.831704  0.738509  0.015403                    1                             219       2       0.821943               1
+05:53:23 B1 ramp 50/s per tenant: achieved 200/200 flows/s, p99 78 ms, failed 0
+05:53:59 B1 ramp 100/s per tenant: achieved 400/400 flows/s, p99 54 ms, failed 0
+05:54:35 B1 ramp 200/s per tenant: achieved 800/800 flows/s, p99 144 ms, failed 0
+05:55:12 B1 ramp 400/s per tenant: achieved 1600/1600 flows/s, p99 481 ms, failed 0
+05:55:51 B1 ramp 800/s per tenant: achieved 2348/3200 flows/s, p99 3109 ms, failed 1023
+05:56:58 B2 noisy 'baseline': B-D p99 108 ms, A achieved 100/100 flows/s
+05:58:02 B2 noisy 'A x10': B-D p99 215 ms, A achieved 726/1000 flows/s
+05:58:03 wrote /results/summary.md
+LOADGEN_FINISHED

@@ -1,0 +1,17 @@
+minikube profile: ids-eval | v1.38.1 | Kubernetes v1.34.1
+node allocatable: 8 CPU, 5036528Ki
+
+pods (RESTARTS > 0 or OOMKilled means a pod crashed during the run):
+NAMESPACE   POD                    RESTARTS   LAST_TERMINATION
+tenant-a    ids-559847448f-d76kl   0          <none>
+tenant-b    ids-6587b555c5-grscp   0          <none>
+tenant-c    ids-cc47bb97f-xb645    0          <none>
+tenant-d    ids-956b8795b-6v497    0          <none>
+
+kubectl top (metrics-server, may be empty if it is not ready yet):
+NAMESPACE     NAME                               CPU(cores)   MEMORY(bytes)   
+ids-loadgen   loadgen                            119m         244Mi           
+tenant-a      ids-559847448f-d76kl               226m         202Mi           
+tenant-b      ids-6587b555c5-grscp               128m         223Mi           
+tenant-c      ids-cc47bb97f-xb645                126m         187Mi           
+tenant-d      ids-956b8795b-6v497                145m         207Mi           
