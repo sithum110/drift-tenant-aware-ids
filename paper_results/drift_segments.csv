@@ -1,0 +1,26 @@
+scenario,model,segment,F1,FPR,recovery flows (mean),seeds not recovered
+gradual,ARF continuous,ramp,0.914 ± 0.005,0.073 ± 0.006,1000.0,0
+gradual,ARF continuous,UNSW only,0.934 ± 0.002,0.151 ± 0.017,1000.0,0
+gradual,Proposed framework,ramp,0.913 ± 0.006,0.072 ± 0.005,1000.0,0
+gradual,Proposed framework,UNSW only,0.934 ± 0.003,0.159 ± 0.016,1000.0,0
+gradual,Ablation: no tenant-aware,ramp,0.91 ± 0.004,0.091 ± 0.005,1000.0,0
+gradual,Ablation: no tenant-aware,UNSW only,0.93 ± 0.003,0.198 ± 0.027,1000.0,0
+gradual,Variant: RF instead of LSTM,ramp,0.919 ± 0.002,0.034 ± 0.004,1000.0,0
+gradual,Variant: RF instead of LSTM,UNSW only,0.944 ± 0.002,0.09 ± 0.003,1000.0,0
+gradual,Periodic RF retrain,ramp,0.837 ± 0.002,0.044 ± 0.001,6260.0,0
+gradual,Periodic RF retrain,UNSW only,0.934 ± 0.0,0.123 ± 0.002,1000.0,0
+recurring,ARF continuous,UNSW 1,0.92 ± 0.001,0.209 ± 0.005,1000.0,0
+recurring,ARF continuous,CIC again,0.942 ± 0.005,0.019 ± 0.002,1000.0,0
+recurring,ARF continuous,UNSW 2,0.92 ± 0.001,0.211 ± 0.006,1000.0,0
+recurring,Proposed framework,UNSW 1,0.924 ± 0.003,0.219 ± 0.009,1000.0,0
+recurring,Proposed framework,CIC again,0.939 ± 0.004,0.024 ± 0.003,1000.0,0
+recurring,Proposed framework,UNSW 2,0.924 ± 0.002,0.239 ± 0.017,1000.0,0
+recurring,Ablation: no tenant-aware,UNSW 1,0.919 ± 0.002,0.242 ± 0.011,1000.0,0
+recurring,Ablation: no tenant-aware,CIC again,0.938 ± 0.003,0.023 ± 0.001,1000.0,0
+recurring,Ablation: no tenant-aware,UNSW 2,0.917 ± 0.001,0.264 ± 0.01,1000.0,0
+recurring,Variant: RF instead of LSTM,UNSW 1,0.926 ± 0.002,0.109 ± 0.012,1060.0,0
+recurring,Variant: RF instead of LSTM,CIC again,0.977 ± 0.002,0.007 ± 0.001,1000.0,0
+recurring,Variant: RF instead of LSTM,UNSW 2,0.928 ± 0.003,0.112 ± 0.014,1000.0,0
+recurring,Periodic RF retrain,UNSW 1,0.8 ± 0.001,0.093 ± 0.001,5900.0,0
+recurring,Periodic RF retrain,CIC again,0.469 ± 0.035,0.103 ± 0.014,5900.0,0
+recurring,Periodic RF retrain,UNSW 2,0.8 ± 0.001,0.093 ± 0.005,5900.0,0

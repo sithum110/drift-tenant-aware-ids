@@ -1,0 +1,17 @@
+scenario,model,F1,Recall,FPR,PR_AUC,ADWIN first alarm (flows after shift)
+"main (delay 0, all labels)",Periodic RF retrain,0.894 ± 0.001,0.86 ± 0.001,0.113 ± 0.002,0.965 ± 0.0,nan ± 0.0
+"main (delay 0, all labels)",ARF continuous,0.929 ± 0.001,0.956 ± 0.003,0.181 ± 0.009,0.986 ± 0.001,nan ± 0.0
+"main (delay 0, all labels)",Proposed framework,0.932 ± 0.002,0.967 ± 0.002,0.193 ± 0.009,0.986 ± 0.001,144.0 ± 22.0
+"main (delay 0, all labels)",Variant: RF instead of LSTM,0.935 ± 0.001,0.928 ± 0.004,0.102 ± 0.01,0.987 ± 0.001,81.0 ± 40.0
+delay 500,Periodic RF retrain,0.894 ± 0.001,0.86 ± 0.001,0.113 ± 0.0,0.966 ± 0.002,nan ± 0.0
+delay 500,ARF continuous,0.925 ± 0.001,0.948 ± 0.003,0.18 ± 0.009,0.983 ± 0.001,nan ± 0.0
+delay 500,Proposed framework,0.928 ± 0.003,0.961 ± 0.001,0.194 ± 0.01,0.983 ± 0.001,608.0 ± 40.0
+delay 500,Variant: RF instead of LSTM,0.928 ± 0.001,0.916 ± 0.006,0.101 ± 0.009,0.984 ± 0.001,566.0 ± 12.0
+delay 2000,Periodic RF retrain,0.894 ± 0.001,0.86 ± 0.001,0.113 ± 0.001,0.965 ± 0.002,nan ± 0.0
+delay 2000,ARF continuous,0.914 ± 0.001,0.925 ± 0.003,0.175 ± 0.009,0.978 ± 0.001,nan ± 0.0
+delay 2000,Proposed framework,0.913 ± 0.003,0.935 ± 0.002,0.2 ± 0.01,0.976 ± 0.001,2106.0 ± 37.0
+delay 2000,Variant: RF instead of LSTM,0.916 ± 0.001,0.891 ± 0.004,0.097 ± 0.008,0.978 ± 0.001,2086.0 ± 42.0
+10% labels,Periodic RF retrain,0.893 ± 0.014,0.864 ± 0.025,0.127 ± 0.012,0.969 ± 0.007,nan ± 0.0
+10% labels,ARF continuous,0.908 ± 0.002,0.943 ± 0.004,0.236 ± 0.01,0.973 ± 0.001,nan ± 0.0
+10% labels,Proposed framework,0.908 ± 0.002,0.937 ± 0.005,0.225 ± 0.012,0.974 ± 0.001,1665.0 ± 1264.0
+10% labels,Variant: RF instead of LSTM,0.91 ± 0.003,0.887 ± 0.008,0.108 ± 0.009,0.979 ± 0.001,1069.0 ± 257.0

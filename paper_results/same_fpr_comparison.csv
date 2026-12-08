@@ -1,0 +1,9 @@
+,Recall,Recall,FPR,FPR,F1,F1
+setting,"one-off, target FPR 0.05","rolling, target FPR 0.05","one-off, target FPR 0.05","rolling, target FPR 0.05","one-off, target FPR 0.05","rolling, target FPR 0.05"
+model,,,,,,
+Proposed framework,0.851 ± 0.01,0.862 ± 0.007,0.041 ± 0.004,0.047 ± 0.003,0.908 ± 0.005,0.913 ± 0.004
+ARF continuous,0.846 ± 0.008,0.857 ± 0.004,0.039 ± 0.005,0.046 ± 0.002,0.906 ± 0.004,0.91 ± 0.002
+Ablation: no tenant-aware,0.828 ± 0.012,0.844 ± 0.004,0.037 ± 0.006,0.046 ± 0.002,0.896 ± 0.006,0.903 ± 0.002
+Variant: RF instead of LSTM,0.856 ± 0.012,0.862 ± 0.013,0.045 ± 0.004,0.048 ± 0.002,0.91 ± 0.007,0.912 ± 0.007
+Periodic RF retrain,0.921 ± 0.005,0.883 ± 0.002,0.097 ± 0.007,0.058 ± 0.002,0.932 ± 0.001,0.922 ± 0.001
+HAT continuous,0.597 ± 0.077,0.65 ± 0.059,0.029 ± 0.007,0.054 ± 0.007,0.738 ± 0.062,0.773 ± 0.043

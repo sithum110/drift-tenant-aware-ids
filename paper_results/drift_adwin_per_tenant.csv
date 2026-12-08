@@ -1,0 +1,28 @@
+scenario,model,tenant,mean_alarms,seeds_with_alarm,mean_first_alarm,fine_tunes
+gradual,Proposed framework,A,1.0,5,25185.6,5.2
+gradual,Proposed framework,B,1.2,5,3730.8,5.2
+gradual,Proposed framework,C,1.2,5,5939.6,5.2
+gradual,Proposed framework,D,1.8,5,7360.2,5.2
+gradual,Ablation: no tenant-aware,global,2.8,5,3584.6,4.8
+gradual,Variant: RF instead of LSTM,A,1.2,5,3373.8,6.4
+gradual,Variant: RF instead of LSTM,B,1.2,5,2554.6,6.4
+gradual,Variant: RF instead of LSTM,C,1.8,5,2425.8,6.4
+gradual,Variant: RF instead of LSTM,D,2.2,5,4254.8,6.4
+recurring,Proposed framework,A,2.6,5,372.6,9.4
+recurring,Proposed framework,B,2.4,5,158.2,9.4
+recurring,Proposed framework,C,2.2,5,394.0,9.4
+recurring,Proposed framework,D,2.2,5,284.6,9.4
+recurring,Ablation: no tenant-aware,global,5.2,5,51.8,6.8
+recurring,Variant: RF instead of LSTM,A,2.0,5,178.2,8.0
+recurring,Variant: RF instead of LSTM,B,2.0,5,98.8,8.0
+recurring,Variant: RF instead of LSTM,C,2.0,5,202.8,8.0
+recurring,Variant: RF instead of LSTM,D,2.0,5,242.6,8.0
+tenant_D,Proposed framework,A,0.8,4,41315.2,4.4
+tenant_D,Proposed framework,B,1.4,4,31312.2,4.4
+tenant_D,Proposed framework,C,0.6,2,36732.0,4.4
+tenant_D,Proposed framework,D,1.2,5,280.0,4.4
+tenant_D,Ablation: no tenant-aware,global,3.2,5,2055.0,4.8
+tenant_D,Variant: RF instead of LSTM,A,1.4,4,15539.0,3.6
+tenant_D,Variant: RF instead of LSTM,B,0.8,2,15467.0,3.6
+tenant_D,Variant: RF instead of LSTM,C,0.4,1,15678.0,3.6
+tenant_D,Variant: RF instead of LSTM,D,1.0,5,191.6,3.6

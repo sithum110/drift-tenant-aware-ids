@@ -1,0 +1,5 @@
+,F1,Recall,FPR,PR_AUC
+train CIC  -> test CIC  (in-domain),0.975 ± 0.001,0.977 ± 0.002,0.007 ± 0.001,0.992 ± 0.001
+train CIC  -> test UNSW (cross-dataset),0.0 ± 0.0,0.0 ± 0.0,0.007 ± 0.004,0.574 ± 0.027
+train UNSW -> test UNSW (in-domain),0.941 ± 0.001,0.943 ± 0.001,0.109 ± 0.006,0.989 ± 0.0
+train UNSW -> test CIC  (cross-dataset),0.026 ± 0.003,0.041 ± 0.004,0.514 ± 0.087,0.139 ± 0.004

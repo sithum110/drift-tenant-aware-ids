@@ -1,0 +1,12 @@
+,ms_per_sample
+Static DT,0.0 ± 0.0
+Static RF,0.0 ± 0.0
+Static LSTM,0.01 ± 0.0
+ARF frozen,0.15 ± 0.01
+HAT frozen,0.03 ± 0.01
+ARF continuous,1.27 ± 0.06
+HAT continuous,0.28 ± 0.06
+Proposed framework,1.54 ± 0.06
+Ablation: no tenant-aware,1.37 ± 0.08
+Ablation: no ADWIN,1.39 ± 0.07
+Variant: RF instead of LSTM,1.47 ± 0.06

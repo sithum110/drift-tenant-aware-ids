@@ -1,0 +1,5 @@
+,fine_tunes,fine_tune_seconds,detection_delay
+full,4.4 ± 0.5,11.2 ± 1.0,144.0 ± 22.1
+no_tenant,2.2 ± 0.8,4.9 ± 1.4,58.2 ± 28.6
+no_adwin,0.0 ± 0.0,0.0 ± 0.0,nan ± 0.0
+rf_variant,4.0 ± 0.0,1.0 ± 0.0,81.4 ± 39.5
