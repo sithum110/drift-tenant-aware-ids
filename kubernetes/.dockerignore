@@ -1,0 +1,5 @@
+results/
+models/
+data/bundle.npz
+*.log
+**/__pycache__
