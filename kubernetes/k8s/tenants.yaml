@@ -1,0 +1,167 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tenant-a
+  labels: {app: ids-eval}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ids
+  namespace: tenant-a
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: ids}}
+  template:
+    metadata:
+      labels: {app: ids}
+    spec:
+      containers:
+      - name: ids
+        image: ids-tenant:eval
+        imagePullPolicy: Never
+        env:
+        - {name: TENANT, value: tenant-a}
+        ports: [{containerPort: 8000}]
+        resources:
+          requests: {cpu: 250m, memory: 384Mi}
+          limits:   {cpu: 500m, memory: 1Gi}
+        readinessProbe:
+          httpGet: {path: /healthz, port: 8000}
+          initialDelaySeconds: 5
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ids
+  namespace: tenant-a
+spec:
+  selector: {app: ids}
+  ports: [{port: 8000, targetPort: 8000}]
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tenant-b
+  labels: {app: ids-eval}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ids
+  namespace: tenant-b
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: ids}}
+  template:
+    metadata:
+      labels: {app: ids}
+    spec:
+      containers:
+      - name: ids
+        image: ids-tenant:eval
+        imagePullPolicy: Never
+        env:
+        - {name: TENANT, value: tenant-b}
+        ports: [{containerPort: 8000}]
+        resources:
+          requests: {cpu: 250m, memory: 384Mi}
+          limits:   {cpu: 500m, memory: 1Gi}
+        readinessProbe:
+          httpGet: {path: /healthz, port: 8000}
+          initialDelaySeconds: 5
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ids
+  namespace: tenant-b
+spec:
+  selector: {app: ids}
+  ports: [{port: 8000, targetPort: 8000}]
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tenant-c
+  labels: {app: ids-eval}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ids
+  namespace: tenant-c
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: ids}}
+  template:
+    metadata:
+      labels: {app: ids}
+    spec:
+      containers:
+      - name: ids
+        image: ids-tenant:eval
+        imagePullPolicy: Never
+        env:
+        - {name: TENANT, value: tenant-c}
+        ports: [{containerPort: 8000}]
+        resources:
+          requests: {cpu: 250m, memory: 384Mi}
+          limits:   {cpu: 500m, memory: 1Gi}
+        readinessProbe:
+          httpGet: {path: /healthz, port: 8000}
+          initialDelaySeconds: 5
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ids
+  namespace: tenant-c
+spec:
+  selector: {app: ids}
+  ports: [{port: 8000, targetPort: 8000}]
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tenant-d
+  labels: {app: ids-eval}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ids
+  namespace: tenant-d
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: ids}}
+  template:
+    metadata:
+      labels: {app: ids}
+    spec:
+      containers:
+      - name: ids
+        image: ids-tenant:eval
+        imagePullPolicy: Never
+        env:
+        - {name: TENANT, value: tenant-d}
+        ports: [{containerPort: 8000}]
+        resources:
+          requests: {cpu: 250m, memory: 384Mi}
+          limits:   {cpu: 500m, memory: 1Gi}
+        readinessProbe:
+          httpGet: {path: /healthz, port: 8000}
+          initialDelaySeconds: 5
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ids
+  namespace: tenant-d
+spec:
+  selector: {app: ids}
+  ports: [{port: 8000, targetPort: 8000}]
